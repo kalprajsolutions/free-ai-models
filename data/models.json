@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-30T14:55:26.851Z",
-  "total_free_models": 65,
+  "updated_at": "2026-12-01T22:15:50.791Z",
+  "total_free_models": 66,
   "sources": [
     "OpenRouter",
     "Kilo Gateway",
@@ -8,31 +8,6 @@
     "config/custom-providers.json"
   ],
   "models": [
-    {
-      "id": "particle-ai/particle-1:free",
-      "name": "Particle AI: Particle-1 (free)",
-      "provider": "Particle ai",
-      "context_window": 1048576,
-      "max_output": 943718,
-      "modalities": [
-        "text",
-        "image"
-      ],
-      "rate_limit": "varies",
-      "notes": "",
-      "source": "https://openrouter.ai/particle-ai/particle-1:free",
-      "created": 1793207893,
-      "available_via": [
-        "OpenRouter",
-        "Kilo Gateway"
-      ],
-      "alt_sources": [
-        {
-          "gateway": "Kilo Gateway",
-          "url": "https://kilo.ai/docs/gateway/models-and-providers"
-        }
-      ]
-    },
     {
       "id": "google/lyria-3-pro-preview",
       "name": "Google: Lyria 3 Pro Preview",
@@ -272,6 +247,30 @@
       ]
     },
     {
+      "id": "scaledown/toolcall:free",
+      "name": "ScaleDown: Toolcall (free)",
+      "provider": "Scaledown",
+      "context_window": 1000000,
+      "max_output": 900000,
+      "modalities": [
+        "text"
+      ],
+      "rate_limit": "varies",
+      "notes": "",
+      "source": "https://openrouter.ai/scaledown/toolcall:free",
+      "created": 1796133865,
+      "available_via": [
+        "OpenRouter",
+        "Kilo Gateway"
+      ],
+      "alt_sources": [
+        {
+          "gateway": "Kilo Gateway",
+          "url": "https://kilo.ai/docs/gateway/models-and-providers"
+        }
+      ]
+    },
+    {
       "id": "nvidia/nemotron-3.5-super-vl:free",
       "name": "NVIDIA: Nemotron 3.5 Super VL (free)",
       "provider": "Nvidia",
@@ -343,6 +342,23 @@
           "gateway": "Kilo Gateway",
           "url": "https://kilo.ai/docs/gateway/models-and-providers"
         }
+      ]
+    },
+    {
+      "id": "scaledown/toolcall",
+      "name": "ScaleDown: Toolcall",
+      "provider": "Scaledown",
+      "context_window": 1000000,
+      "max_output": 0,
+      "modalities": [
+        "text"
+      ],
+      "rate_limit": "200 req/hour (anonymous, no auth) · higher for signed-in accounts",
+      "notes": "",
+      "source": "https://kilo.ai/docs/gateway/models-and-providers",
+      "created": 1796083200,
+      "available_via": [
+        "Kilo Gateway"
       ]
     },
     {
@@ -1130,6 +1146,40 @@
       ]
     },
     {
+      "id": "aihubmix/elephant-1-free",
+      "name": "Elephant 1 (free)",
+      "provider": "AIHubMix",
+      "context_window": 0,
+      "max_output": 0,
+      "modalities": [
+        "text"
+      ],
+      "rate_limit": "varies",
+      "notes": "",
+      "source": "https://aihubmix.com/models",
+      "created": null,
+      "available_via": [
+        "AIHubMix"
+      ]
+    },
+    {
+      "id": "aihubmix/mammoth-1-free",
+      "name": "Mammoth 1 (free)",
+      "provider": "AIHubMix",
+      "context_window": 0,
+      "max_output": 0,
+      "modalities": [
+        "text"
+      ],
+      "rate_limit": "varies",
+      "notes": "",
+      "source": "https://aihubmix.com/models",
+      "created": null,
+      "available_via": [
+        "AIHubMix"
+      ]
+    },
+    {
       "id": "aihubmix/nemotron-3.5-super-vl-free",
       "name": "Nemotron 3.5 Super VL (free)",
       "provider": "AIHubMix",
@@ -1150,40 +1200,6 @@
     {
       "id": "aihubmix/span-01-lite-free",
       "name": "Span 01 Lite (free)",
-      "provider": "AIHubMix",
-      "context_window": 0,
-      "max_output": 0,
-      "modalities": [
-        "text"
-      ],
-      "rate_limit": "varies",
-      "notes": "",
-      "source": "https://aihubmix.com/models",
-      "created": null,
-      "available_via": [
-        "AIHubMix"
-      ]
-    },
-    {
-      "id": "aihubmix/elephant-1-free",
-      "name": "Elephant 1 (free)",
-      "provider": "AIHubMix",
-      "context_window": 0,
-      "max_output": 0,
-      "modalities": [
-        "text"
-      ],
-      "rate_limit": "varies",
-      "notes": "",
-      "source": "https://aihubmix.com/models",
-      "created": null,
-      "available_via": [
-        "AIHubMix"
-      ]
-    },
-    {
-      "id": "aihubmix/mammoth-1-free",
-      "name": "Mammoth 1 (free)",
       "provider": "AIHubMix",
       "context_window": 0,
       "max_output": 0,
