@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T03:28:07.564Z",
+  "updated_at": "2026-12-04T04:59:30.253Z",
   "total_free_models": 70,
   "sources": [
     "OpenRouter",
@@ -8,6 +8,31 @@
     "config/custom-providers.json"
   ],
   "models": [
+    {
+      "id": "particle-ai/particle-1:free",
+      "name": "Particle AI: Particle-1 (free)",
+      "provider": "Particle ai",
+      "context_window": 1048576,
+      "max_output": 943718,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "rate_limit": "varies",
+      "notes": "",
+      "source": "https://openrouter.ai/particle-ai/particle-1:free",
+      "created": 1793207893,
+      "available_via": [
+        "OpenRouter",
+        "Kilo Gateway"
+      ],
+      "alt_sources": [
+        {
+          "gateway": "Kilo Gateway",
+          "url": "https://kilo.ai/docs/gateway/models-and-providers"
+        }
+      ]
+    },
     {
       "id": "google/lyria-3-pro-preview",
       "name": "Google: Lyria 3 Pro Preview",
@@ -557,23 +582,6 @@
       ]
     },
     {
-      "id": "recursive/flint-v1.0",
-      "name": "Recursive: Flint",
-      "provider": "Recursive",
-      "context_window": 262144,
-      "max_output": 262144,
-      "modalities": [
-        "text"
-      ],
-      "rate_limit": "200 req/hour (anonymous, no auth) · higher for signed-in accounts",
-      "notes": "",
-      "source": "https://kilo.ai/docs/gateway/models-and-providers",
-      "created": 1794787200,
-      "available_via": [
-        "Kilo Gateway"
-      ]
-    },
-    {
       "id": "recursive/flint-v1.1",
       "name": "Recursive: Flint v1.1",
       "provider": "Recursive",
@@ -585,7 +593,7 @@
       "rate_limit": "200 req/hour (anonymous, no auth) · higher for signed-in accounts",
       "notes": "",
       "source": "https://kilo.ai/docs/gateway/models-and-providers",
-      "created": 1794787200,
+      "created": 1796169600,
       "available_via": [
         "Kilo Gateway"
       ]
