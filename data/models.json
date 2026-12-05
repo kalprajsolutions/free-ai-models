@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-04T04:59:30.253Z",
-  "total_free_models": 70,
+  "updated_at": "2026-12-05T12:57:18.560Z",
+  "total_free_models": 72,
   "sources": [
     "OpenRouter",
     "Kilo Gateway",
@@ -8,6 +8,34 @@
     "config/custom-providers.json"
   ],
   "models": [
+    {
+      "id": "stealth/tinsel-alpha",
+      "name": "Tinsel Alpha",
+      "provider": "Stealth",
+      "context_window": 1048576,
+      "max_output": 943718,
+      "modalities": [
+        "text",
+        "image",
+        "video",
+        "file",
+        "audio"
+      ],
+      "rate_limit": "varies",
+      "notes": "",
+      "source": "https://openrouter.ai/stealth/tinsel-alpha",
+      "created": 1796352012,
+      "available_via": [
+        "OpenRouter",
+        "Kilo Gateway"
+      ],
+      "alt_sources": [
+        {
+          "gateway": "Kilo Gateway",
+          "url": "https://kilo.ai/docs/gateway/models-and-providers"
+        }
+      ]
+    },
     {
       "id": "particle-ai/particle-1:free",
       "name": "Particle AI: Particle-1 (free)",
@@ -1148,6 +1176,24 @@
       "notes": "",
       "source": "https://aihubmix.com/models",
       "created": "2026-11-11",
+      "available_via": [
+        "AIHubMix"
+      ]
+    },
+    {
+      "id": "aihubmix/tinsel-alpha-free",
+      "name": "Tinsel Alpha (free)",
+      "provider": "AIHubMix",
+      "context_window": 0,
+      "max_output": 0,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "rate_limit": "varies",
+      "notes": "",
+      "source": "https://aihubmix.com/models",
+      "created": null,
       "available_via": [
         "AIHubMix"
       ]
