@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T12:54:00.437Z",
+  "updated_at": "2026-12-07T14:42:59.193Z",
   "total_free_models": 72,
   "sources": [
     "OpenRouter",
@@ -8,6 +8,25 @@
     "config/custom-providers.json"
   ],
   "models": [
+    {
+      "id": "subquadratic/subq-savant-1.4",
+      "name": "SubQ Savant 1.4",
+      "provider": "Subquadratic",
+      "context_window": 4194304,
+      "max_output": 4194304,
+      "modalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "rate_limit": "200 req/hour (anonymous, no auth) · higher for signed-in accounts",
+      "notes": "",
+      "source": "https://kilo.ai/docs/gateway/models-and-providers",
+      "created": 1796169600,
+      "available_via": [
+        "Kilo Gateway"
+      ]
+    },
     {
       "id": "stealth/tinsel-alpha",
       "name": "Tinsel Alpha",
@@ -274,30 +293,6 @@
       "notes": "No API key required",
       "source": "https://pollinations.ai",
       "created": null
-    },
-    {
-      "id": "baidu/ernie-5.5-flash-preview:free",
-      "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
-      "provider": "Baidu",
-      "context_window": 1024000,
-      "max_output": 921600,
-      "modalities": [
-        "text"
-      ],
-      "rate_limit": "varies",
-      "notes": "",
-      "source": "https://openrouter.ai/baidu/ernie-5.5-flash-preview:free",
-      "created": 1794333533,
-      "available_via": [
-        "OpenRouter",
-        "Kilo Gateway"
-      ],
-      "alt_sources": [
-        {
-          "gateway": "Kilo Gateway",
-          "url": "https://kilo.ai/docs/gateway/models-and-providers"
-        }
-      ]
     },
     {
       "id": "scaledown/toolcall:free",

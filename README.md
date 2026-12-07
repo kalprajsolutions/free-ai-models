@@ -57,24 +57,24 @@ Each model entry includes:
 ## Free models (auto-updated daily)
 
 <!-- TABLE_START -->
-> Last updated: **Sun, 06 Dec 2026 12:54:00 UTC** · 72 models tracked
+> Last updated: **Mon, 07 Dec 2026 14:42:59 UTC** · 72 models tracked
 
 | # | Model | Provider | Context | Modalities | Rate Limit | Source |
 |---|-------|----------|---------|------------|------------|--------|
-| 1 | **Tinsel Alpha** | Stealth | 1M | 💬 text, 🖼️ vision, video, 📄 files, audio | varies | [link](https://openrouter.ai/stealth/tinsel-alpha) |
-| 2 | **Particle AI: Particle-1 (free)** | Particle ai | 1M | 💬 text, 🖼️ vision | varies | [link](https://openrouter.ai/particle-ai/particle-1:free) |
-| 3 | **Google: Lyria 3 Pro Preview** | Google | 1M | 💬 text, 🖼️ vision, audio | varies | [link](https://openrouter.ai/google/lyria-3-pro-preview) |
-| 4 | **Google: Lyria 3 Clip Preview** | Google | 1M | 💬 text, 🖼️ vision, audio | varies | [link](https://openrouter.ai/google/lyria-3-clip-preview) |
-| 5 | **Reflection: Beam 1.0 Contributor** | Reflection | 1M | 💬 text | 200 req/hour (anonymous, no auth) · higher for signed-in accounts | [link](https://kilo.ai/docs/gateway/models-and-providers) |
-| 6 | **Xiaomi Mimo V2.6 Pro (free)** | Xiaomi | 1M | 💬 text, 🖼️ vision, video, audio | varies | [link](https://aihubmix.com/models) |
-| 7 | **Coding GLM 5.3 (free)** | Zhipu | 1M | 💬 text | varies | [link](https://aihubmix.com/models) |
-| 8 | **Xiaomi Mimo V2.6 Flash (free)** | Xiaomi | 1M | 💬 text, 🖼️ vision, video, audio | varies | [link](https://aihubmix.com/models) |
-| 9 | **Nemotron 3.5 Lightning (free)** | Nvidia | 1M | 💬 text | varies | [link](https://aihubmix.com/models) |
-| 10 | **Coding Kimi K3 (free)** | Moonshot | 1M | 💬 text, 🖼️ vision, video | varies | [link](https://aihubmix.com/models) |
-| 11 | **Nemotron 3 Ultra 550B A55B (free)** | Nvidia | 1M | 💬 text | varies | [link](https://aihubmix.com/models) |
-| 12 | **Coding GLM 5.4 (free)** | Zhipu | 1M | 💬 text, 🖼️ vision, video, document | varies | [link](https://aihubmix.com/models) |
-| 13 | **Gemini 2.0 Flash** | Pollinations AI | 1M | 💬 text, 🖼️ vision | unlimited (no auth) | [link](https://pollinations.ai) |
-| 14 | **Baidu: ERNIE-5.5-Flash-Preview (free)** | Baidu | 1M | 💬 text | varies | [link](https://openrouter.ai/baidu/ernie-5.5-flash-preview:free) |
+| 1 | **SubQ Savant 1.4** | Subquadratic | 4M | 💬 text, 🖼️ vision, 📄 files | 200 req/hour (anonymous, no auth) · higher for signed-in accounts | [link](https://kilo.ai/docs/gateway/models-and-providers) |
+| 2 | **Tinsel Alpha** | Stealth | 1M | 💬 text, 🖼️ vision, video, 📄 files, audio | varies | [link](https://openrouter.ai/stealth/tinsel-alpha) |
+| 3 | **Particle AI: Particle-1 (free)** | Particle ai | 1M | 💬 text, 🖼️ vision | varies | [link](https://openrouter.ai/particle-ai/particle-1:free) |
+| 4 | **Google: Lyria 3 Pro Preview** | Google | 1M | 💬 text, 🖼️ vision, audio | varies | [link](https://openrouter.ai/google/lyria-3-pro-preview) |
+| 5 | **Google: Lyria 3 Clip Preview** | Google | 1M | 💬 text, 🖼️ vision, audio | varies | [link](https://openrouter.ai/google/lyria-3-clip-preview) |
+| 6 | **Reflection: Beam 1.0 Contributor** | Reflection | 1M | 💬 text | 200 req/hour (anonymous, no auth) · higher for signed-in accounts | [link](https://kilo.ai/docs/gateway/models-and-providers) |
+| 7 | **Xiaomi Mimo V2.6 Pro (free)** | Xiaomi | 1M | 💬 text, 🖼️ vision, video, audio | varies | [link](https://aihubmix.com/models) |
+| 8 | **Coding GLM 5.3 (free)** | Zhipu | 1M | 💬 text | varies | [link](https://aihubmix.com/models) |
+| 9 | **Xiaomi Mimo V2.6 Flash (free)** | Xiaomi | 1M | 💬 text, 🖼️ vision, video, audio | varies | [link](https://aihubmix.com/models) |
+| 10 | **Nemotron 3.5 Lightning (free)** | Nvidia | 1M | 💬 text | varies | [link](https://aihubmix.com/models) |
+| 11 | **Coding Kimi K3 (free)** | Moonshot | 1M | 💬 text, 🖼️ vision, video | varies | [link](https://aihubmix.com/models) |
+| 12 | **Nemotron 3 Ultra 550B A55B (free)** | Nvidia | 1M | 💬 text | varies | [link](https://aihubmix.com/models) |
+| 13 | **Coding GLM 5.4 (free)** | Zhipu | 1M | 💬 text, 🖼️ vision, video, document | varies | [link](https://aihubmix.com/models) |
+| 14 | **Gemini 2.0 Flash** | Pollinations AI | 1M | 💬 text, 🖼️ vision | unlimited (no auth) | [link](https://pollinations.ai) |
 | 15 | **ScaleDown: Toolcall (free)** | Scaledown | 1M | 💬 text | varies | [link](https://openrouter.ai/scaledown/toolcall:free) |
 | 16 | **NVIDIA: Nemotron 3.5 Super VL (free)** | Nvidia | 1M | 💬 text, 🖼️ vision, video | 40 req/min | [link](https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free) |
 | 17 | **NVIDIA: Nemotron 3.5 Lightning (free)** | Nvidia | 1M | 💬 text | 40 req/min | [link](https://openrouter.ai/nvidia/nemotron-3.5-lightning:free) |
