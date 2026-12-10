@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T17:39:26.759Z",
+  "updated_at": "2026-12-10T19:15:16.115Z",
   "total_free_models": 74,
   "sources": [
     "OpenRouter",
@@ -44,31 +44,6 @@
       "notes": "",
       "source": "https://openrouter.ai/meta/muse-ember-1.1:free",
       "created": 1796741635,
-      "available_via": [
-        "OpenRouter",
-        "Kilo Gateway"
-      ],
-      "alt_sources": [
-        {
-          "gateway": "Kilo Gateway",
-          "url": "https://kilo.ai/docs/gateway/models-and-providers"
-        }
-      ]
-    },
-    {
-      "id": "particle-ai/particle-1:free",
-      "name": "Particle AI: Particle-1 (free)",
-      "provider": "Particle ai",
-      "context_window": 1048576,
-      "max_output": 943718,
-      "modalities": [
-        "text",
-        "image"
-      ],
-      "rate_limit": "varies",
-      "notes": "",
-      "source": "https://openrouter.ai/particle-ai/particle-1:free",
-      "created": 1793207893,
       "available_via": [
         "OpenRouter",
         "Kilo Gateway"
@@ -166,6 +141,27 @@
       "created": 1796083200,
       "available_via": [
         "Kilo Gateway"
+      ]
+    },
+    {
+      "id": "aihubmix/muse-ember-1.1-free",
+      "name": "Muse Ember 1.1 (free)",
+      "provider": "Meta",
+      "context_window": 1048576,
+      "max_output": 524288,
+      "modalities": [
+        "text",
+        "image",
+        "video",
+        "audio",
+        "file"
+      ],
+      "rate_limit": "varies",
+      "notes": "",
+      "source": "https://aihubmix.com/models",
+      "created": null,
+      "available_via": [
+        "AIHubMix"
       ]
     },
     {
@@ -648,24 +644,6 @@
       ]
     },
     {
-      "id": "aihubmix/intern-s2-free",
-      "name": "Intern S2 (free)",
-      "provider": "AIHubMix",
-      "context_window": 262144,
-      "max_output": 0,
-      "modalities": [
-        "text",
-        "image"
-      ],
-      "rate_limit": "varies",
-      "notes": "",
-      "source": "https://aihubmix.com/models",
-      "created": "2026-05-14",
-      "available_via": [
-        "AIHubMix"
-      ]
-    },
-    {
       "id": "aihubmix/agents-a1-free",
       "name": "Agents A1 (free)",
       "provider": "AIHubMix",
@@ -679,6 +657,24 @@
       "notes": "",
       "source": "https://aihubmix.com/models",
       "created": "2026-06-26",
+      "available_via": [
+        "AIHubMix"
+      ]
+    },
+    {
+      "id": "aihubmix/intern-s2-free",
+      "name": "Intern S2 (free)",
+      "provider": "AIHubMix",
+      "context_window": 262144,
+      "max_output": 0,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "rate_limit": "varies",
+      "notes": "",
+      "source": "https://aihubmix.com/models",
+      "created": "2026-05-14",
       "available_via": [
         "AIHubMix"
       ]
@@ -1204,6 +1200,26 @@
       ]
     },
     {
+      "id": "aihubmix/happywan-prime",
+      "name": "Happywan Prime",
+      "provider": "Alibaba",
+      "context_window": 0,
+      "max_output": 0,
+      "modalities": [
+        "text",
+        "image",
+        "video",
+        "audio"
+      ],
+      "rate_limit": "varies",
+      "notes": "",
+      "source": "https://aihubmix.com/models",
+      "created": "2026-12-8",
+      "available_via": [
+        "AIHubMix"
+      ]
+    },
+    {
       "id": "aihubmix/doubao-seedream-5-5",
       "name": "Doubao Seedream 5.5",
       "provider": "Bytedance",
@@ -1217,24 +1233,6 @@
       "notes": "",
       "source": "https://aihubmix.com/models",
       "created": "2026-11-11",
-      "available_via": [
-        "AIHubMix"
-      ]
-    },
-    {
-      "id": "aihubmix/muse-ember-1.1-free",
-      "name": "Muse Ember 1.1 (free)",
-      "provider": "AIHubMix",
-      "context_window": 0,
-      "max_output": 0,
-      "modalities": [
-        "text",
-        "image"
-      ],
-      "rate_limit": "varies",
-      "notes": "",
-      "source": "https://aihubmix.com/models",
-      "created": null,
       "available_via": [
         "AIHubMix"
       ]
