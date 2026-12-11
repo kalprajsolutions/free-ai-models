@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T19:15:16.115Z",
+  "updated_at": "2026-12-11T20:29:18.438Z",
   "total_free_models": 74,
   "sources": [
     "OpenRouter",
@@ -571,14 +571,7 @@
       "source": "https://openrouter.ai/liquid/lfm-3-1.7b:free",
       "created": 1794009477,
       "available_via": [
-        "OpenRouter",
-        "Kilo Gateway"
-      ],
-      "alt_sources": [
-        {
-          "gateway": "Kilo Gateway",
-          "url": "https://kilo.ai/docs/gateway/models-and-providers"
-        }
+        "OpenRouter"
       ]
     },
     {
@@ -616,14 +609,7 @@
       "source": "https://openrouter.ai/google/gemma-4-31b-it:free",
       "created": 1775148486,
       "available_via": [
-        "OpenRouter",
-        "Kilo Gateway"
-      ],
-      "alt_sources": [
-        {
-          "gateway": "Kilo Gateway",
-          "url": "https://kilo.ai/docs/gateway/models-and-providers"
-        }
+        "OpenRouter"
       ]
     },
     {
