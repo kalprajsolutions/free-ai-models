@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T20:29:18.438Z",
+  "updated_at": "2026-12-12T19:18:07.571Z",
   "total_free_models": 74,
   "sources": [
     "OpenRouter",
@@ -1293,23 +1293,6 @@
       ]
     },
     {
-      "id": "aihubmix/elephant-1-free",
-      "name": "Elephant 1 (free)",
-      "provider": "AIHubMix",
-      "context_window": 0,
-      "max_output": 0,
-      "modalities": [
-        "text"
-      ],
-      "rate_limit": "varies",
-      "notes": "",
-      "source": "https://aihubmix.com/models",
-      "created": null,
-      "available_via": [
-        "AIHubMix"
-      ]
-    },
-    {
       "id": "aihubmix/nemotron-3.5-super-vl-free",
       "name": "Nemotron 3.5 Super VL (free)",
       "provider": "AIHubMix",
@@ -1330,6 +1313,23 @@
     {
       "id": "aihubmix/span-01-lite-free",
       "name": "Span 01 Lite (free)",
+      "provider": "AIHubMix",
+      "context_window": 0,
+      "max_output": 0,
+      "modalities": [
+        "text"
+      ],
+      "rate_limit": "varies",
+      "notes": "",
+      "source": "https://aihubmix.com/models",
+      "created": null,
+      "available_via": [
+        "AIHubMix"
+      ]
+    },
+    {
+      "id": "aihubmix/elephant-1-free",
+      "name": "Elephant 1 (free)",
       "provider": "AIHubMix",
       "context_window": 0,
       "max_output": 0,
