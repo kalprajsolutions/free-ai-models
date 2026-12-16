@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T00:02:15.094Z",
-  "total_free_models": 80,
+  "updated_at": "2026-12-16T15:06:19.683Z",
+  "total_free_models": 75,
   "sources": [
     "OpenRouter",
     "Kilo Gateway",
@@ -28,22 +28,19 @@
       ]
     },
     {
-      "id": "meta/muse-ember-1.1:free",
-      "name": "Meta: Muse Ember 1.1 (free)",
-      "provider": "Meta",
+      "id": "google/lyria-4",
+      "name": "Google: Lyria 4",
+      "provider": "Google",
       "context_window": 1048576,
-      "max_output": 524288,
+      "max_output": 65536,
       "modalities": [
         "text",
-        "image",
-        "video",
-        "file",
         "audio"
       ],
       "rate_limit": "varies",
       "notes": "",
-      "source": "https://openrouter.ai/meta/muse-ember-1.1:free",
-      "created": 1796741635,
+      "source": "https://openrouter.ai/google/lyria-4",
+      "created": 1797376078,
       "available_via": [
         "OpenRouter",
         "Kilo Gateway"
@@ -156,46 +153,6 @@
       ]
     },
     {
-      "id": "meta/muse-ember-1.1",
-      "name": "Meta: Muse Ember 1.1",
-      "provider": "Meta",
-      "context_window": 1048576,
-      "max_output": 1048576,
-      "modalities": [
-        "text",
-        "image",
-        "file"
-      ],
-      "rate_limit": "200 req/hour (anonymous, no auth) · higher for signed-in accounts",
-      "notes": "",
-      "source": "https://kilo.ai/docs/gateway/models-and-providers",
-      "created": 1796688000,
-      "available_via": [
-        "Kilo Gateway"
-      ]
-    },
-    {
-      "id": "aihubmix/muse-ember-1.1-free",
-      "name": "Muse Ember 1.1 (free)",
-      "provider": "Meta",
-      "context_window": 1048576,
-      "max_output": 524288,
-      "modalities": [
-        "text",
-        "image",
-        "video",
-        "audio",
-        "file"
-      ],
-      "rate_limit": "varies",
-      "notes": "",
-      "source": "https://aihubmix.com/models",
-      "created": null,
-      "available_via": [
-        "AIHubMix"
-      ]
-    },
-    {
       "id": "aihubmix/xiaomi-mimo-v2.6-pro-free",
       "name": "Xiaomi Mimo V2.6 Pro (free)",
       "provider": "Xiaomi",
@@ -265,25 +222,6 @@
       "notes": "",
       "source": "https://aihubmix.com/models",
       "created": "2026-08-11",
-      "available_via": [
-        "AIHubMix"
-      ]
-    },
-    {
-      "id": "aihubmix/coding-kimi-k3-free",
-      "name": "Coding Kimi K3 (free)",
-      "provider": "Moonshot",
-      "context_window": 1048576,
-      "max_output": 1048576,
-      "modalities": [
-        "text",
-        "image",
-        "video"
-      ],
-      "rate_limit": "varies",
-      "notes": "",
-      "source": "https://aihubmix.com/models",
-      "created": "2026-07-16",
       "available_via": [
         "AIHubMix"
       ]
@@ -772,25 +710,6 @@
       ]
     },
     {
-      "id": "aihubmix/k2.6-code-preview-free",
-      "name": "K2.6 Code Preview (free)",
-      "provider": "Moonshot",
-      "context_window": 262144,
-      "max_output": 256000,
-      "modalities": [
-        "text",
-        "image",
-        "video"
-      ],
-      "rate_limit": "varies",
-      "notes": "",
-      "source": "https://aihubmix.com/models",
-      "created": null,
-      "available_via": [
-        "AIHubMix"
-      ]
-    },
-    {
       "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
       "name": "NVIDIA: Nemotron 3 Nano Omni (free)",
       "provider": "Nvidia",
@@ -864,25 +783,6 @@
       "notes": "",
       "source": "https://aihubmix.com/models",
       "created": "2026-06-09",
-      "available_via": [
-        "AIHubMix"
-      ]
-    },
-    {
-      "id": "aihubmix/kimi-for-coding-free",
-      "name": "Kimi For Coding (free)",
-      "provider": "Moonshot",
-      "context_window": 256000,
-      "max_output": 32768,
-      "modalities": [
-        "text",
-        "image",
-        "video"
-      ],
-      "rate_limit": "varies",
-      "notes": "",
-      "source": "https://aihubmix.com/models",
-      "created": "2026-06-12",
       "available_via": [
         "AIHubMix"
       ]
