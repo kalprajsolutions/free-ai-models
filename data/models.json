@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T10:47:03.832Z",
-  "total_free_models": 75,
+  "updated_at": "2026-12-18T10:20:34.115Z",
+  "total_free_models": 77,
   "sources": [
     "OpenRouter",
     "Kilo Gateway",
@@ -516,7 +516,14 @@
       "source": "https://openrouter.ai/~recursive/flint-latest:free",
       "created": 1796252847,
       "available_via": [
-        "OpenRouter"
+        "OpenRouter",
+        "Kilo Gateway"
+      ],
+      "alt_sources": [
+        {
+          "gateway": "Kilo Gateway",
+          "url": "https://kilo.ai/docs/gateway/models-and-providers"
+        }
       ]
     },
     {
@@ -1151,6 +1158,44 @@
       "notes": "",
       "source": "https://aihubmix.com/models",
       "created": "2026-09-14",
+      "available_via": [
+        "AIHubMix"
+      ]
+    },
+    {
+      "id": "aihubmix/muse-image-2",
+      "name": "Muse Image 2",
+      "provider": "Meta",
+      "context_window": 0,
+      "max_output": 0,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "rate_limit": "varies",
+      "notes": "",
+      "source": "https://aihubmix.com/models",
+      "created": "2026-12-17",
+      "available_via": [
+        "AIHubMix"
+      ]
+    },
+    {
+      "id": "aihubmix/muse-video-2",
+      "name": "Muse Video 2",
+      "provider": "Meta",
+      "context_window": 0,
+      "max_output": 0,
+      "modalities": [
+        "text",
+        "image",
+        "video",
+        "audio"
+      ],
+      "rate_limit": "varies",
+      "notes": "",
+      "source": "https://aihubmix.com/models",
+      "created": "2026-12-17",
       "available_via": [
         "AIHubMix"
       ]
