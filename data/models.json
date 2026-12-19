@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T10:20:34.115Z",
-  "total_free_models": 77,
+  "updated_at": "2026-12-19T09:52:46.210Z",
+  "total_free_models": 76,
   "sources": [
     "OpenRouter",
     "Kilo Gateway",
@@ -25,6 +25,30 @@
       "created": 1796169600,
       "available_via": [
         "Kilo Gateway"
+      ]
+    },
+    {
+      "id": "prime-intellect/intellect-4:free",
+      "name": "Prime Intellect: INTELLECT-4 (free)",
+      "provider": "Prime intellect",
+      "context_window": 1048576,
+      "max_output": 131072,
+      "modalities": [
+        "text"
+      ],
+      "rate_limit": "varies",
+      "notes": "",
+      "source": "https://openrouter.ai/prime-intellect/intellect-4:free",
+      "created": 1797646072,
+      "available_via": [
+        "OpenRouter",
+        "Kilo Gateway"
+      ],
+      "alt_sources": [
+        {
+          "gateway": "Kilo Gateway",
+          "url": "https://kilo.ai/docs/gateway/models-and-providers"
+        }
       ]
     },
     {
@@ -66,14 +90,7 @@
       "source": "https://openrouter.ai/~z-ai/glm-latest:free",
       "created": 1787151053,
       "available_via": [
-        "OpenRouter",
-        "Kilo Gateway"
-      ],
-      "alt_sources": [
-        {
-          "gateway": "Kilo Gateway",
-          "url": "https://kilo.ai/docs/gateway/models-and-providers"
-        }
+        "OpenRouter"
       ]
     },
     {
@@ -90,14 +107,7 @@
       "source": "https://openrouter.ai/z-ai/glm-5.3:free",
       "created": 1787086655,
       "available_via": [
-        "OpenRouter",
-        "Kilo Gateway"
-      ],
-      "alt_sources": [
-        {
-          "gateway": "Kilo Gateway",
-          "url": "https://kilo.ai/docs/gateway/models-and-providers"
-        }
+        "OpenRouter"
       ]
     },
     {
@@ -564,7 +574,14 @@
       "source": "https://openrouter.ai/liquid/lfm-3-1.7b:free",
       "created": 1794009477,
       "available_via": [
-        "OpenRouter"
+        "OpenRouter",
+        "Kilo Gateway"
+      ],
+      "alt_sources": [
+        {
+          "gateway": "Kilo Gateway",
+          "url": "https://kilo.ai/docs/gateway/models-and-providers"
+        }
       ]
     },
     {
@@ -1007,24 +1024,6 @@
       ]
     },
     {
-      "id": "quiverai/arrow-2.5",
-      "name": "Arrow 2.5",
-      "provider": "Quiverai",
-      "context_window": 131072,
-      "max_output": 65536,
-      "modalities": [
-        "text",
-        "image"
-      ],
-      "rate_limit": "200 req/hour (anonymous, no auth) · higher for signed-in accounts",
-      "notes": "",
-      "source": "https://kilo.ai/docs/gateway/models-and-providers",
-      "created": 1797292800,
-      "available_via": [
-        "Kilo Gateway"
-      ]
-    },
-    {
       "id": "aihubmix/lfm-2.5-2.6b-free",
       "name": "Lfm 2.5 2.6b (free)",
       "provider": "Liquid",
@@ -1037,25 +1036,6 @@
       "notes": "",
       "source": "https://aihubmix.com/models",
       "created": "2026-08-12",
-      "available_via": [
-        "AIHubMix"
-      ]
-    },
-    {
-      "id": "aihubmix/gpt-realtime-2.1",
-      "name": "GPT Realtime 2.1",
-      "provider": "Openai",
-      "context_window": 128000,
-      "max_output": 32000,
-      "modalities": [
-        "text",
-        "audio",
-        "image"
-      ],
-      "rate_limit": "varies",
-      "notes": "",
-      "source": "https://aihubmix.com/models",
-      "created": "2026-07-06",
       "available_via": [
         "AIHubMix"
       ]
@@ -1362,6 +1342,23 @@
       ]
     },
     {
+      "id": "aihubmix/elephant-1-free",
+      "name": "Elephant 1 (free)",
+      "provider": "AIHubMix",
+      "context_window": 0,
+      "max_output": 0,
+      "modalities": [
+        "text"
+      ],
+      "rate_limit": "varies",
+      "notes": "",
+      "source": "https://aihubmix.com/models",
+      "created": null,
+      "available_via": [
+        "AIHubMix"
+      ]
+    },
+    {
       "id": "aihubmix/nemotron-3.5-super-vl-free",
       "name": "Nemotron 3.5 Super VL (free)",
       "provider": "AIHubMix",
@@ -1382,23 +1379,6 @@
     {
       "id": "aihubmix/span-01-lite-free",
       "name": "Span 01 Lite (free)",
-      "provider": "AIHubMix",
-      "context_window": 0,
-      "max_output": 0,
-      "modalities": [
-        "text"
-      ],
-      "rate_limit": "varies",
-      "notes": "",
-      "source": "https://aihubmix.com/models",
-      "created": null,
-      "available_via": [
-        "AIHubMix"
-      ]
-    },
-    {
-      "id": "aihubmix/elephant-1-free",
-      "name": "Elephant 1 (free)",
       "provider": "AIHubMix",
       "context_window": 0,
       "max_output": 0,
