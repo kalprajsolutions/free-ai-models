@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21T11:32:03.761Z",
-  "total_free_models": 76,
+  "updated_at": "2026-12-22T11:00:07.747Z",
+  "total_free_models": 77,
   "sources": [
     "OpenRouter",
     "Kilo Gateway",
@@ -144,6 +144,40 @@
       ]
     },
     {
+      "id": "reflection/beam-contributor",
+      "name": "Reflection: Beam 1.0 Contributor",
+      "provider": "Reflection",
+      "context_window": 1048576,
+      "max_output": 131072,
+      "modalities": [
+        "text"
+      ],
+      "rate_limit": "200 req/hour (anonymous, no auth) · higher for signed-in accounts",
+      "notes": "",
+      "source": "https://kilo.ai/docs/gateway/models-and-providers",
+      "created": 1796083200,
+      "available_via": [
+        "Kilo Gateway"
+      ]
+    },
+    {
+      "id": "aihubmix/intellect-4-free",
+      "name": "Intellect 4 (free)",
+      "provider": "Prime intellect",
+      "context_window": 1048576,
+      "max_output": 131072,
+      "modalities": [
+        "text"
+      ],
+      "rate_limit": "varies",
+      "notes": "",
+      "source": "https://aihubmix.com/models",
+      "created": null,
+      "available_via": [
+        "AIHubMix"
+      ]
+    },
+    {
       "id": "aihubmix/xiaomi-mimo-v2.6-pro-free",
       "name": "Xiaomi Mimo V2.6 Pro (free)",
       "provider": "Xiaomi",
@@ -213,23 +247,6 @@
       "notes": "",
       "source": "https://aihubmix.com/models",
       "created": "2026-08-11",
-      "available_via": [
-        "AIHubMix"
-      ]
-    },
-    {
-      "id": "aihubmix/nemotron-3-ultra-550b-a55b-free",
-      "name": "Nemotron 3 Ultra 550B A55B (free)",
-      "provider": "Nvidia",
-      "context_window": 1048576,
-      "max_output": 0,
-      "modalities": [
-        "text"
-      ],
-      "rate_limit": "varies",
-      "notes": "",
-      "source": "https://aihubmix.com/models",
-      "created": "2026-06-04",
       "available_via": [
         "AIHubMix"
       ]
@@ -1202,8 +1219,8 @@
       ]
     },
     {
-      "id": "aihubmix/intellect-4-free",
-      "name": "Intellect 4 (free)",
+      "id": "aihubmix/toolcall-fast-free",
+      "name": "Toolcall Fast (free)",
       "provider": "AIHubMix",
       "context_window": 0,
       "max_output": 0,
@@ -1340,23 +1357,6 @@
       ]
     },
     {
-      "id": "aihubmix/elephant-1-free",
-      "name": "Elephant 1 (free)",
-      "provider": "AIHubMix",
-      "context_window": 0,
-      "max_output": 0,
-      "modalities": [
-        "text"
-      ],
-      "rate_limit": "varies",
-      "notes": "",
-      "source": "https://aihubmix.com/models",
-      "created": null,
-      "available_via": [
-        "AIHubMix"
-      ]
-    },
-    {
       "id": "aihubmix/nemotron-3.5-super-vl-free",
       "name": "Nemotron 3.5 Super VL (free)",
       "provider": "AIHubMix",
@@ -1394,6 +1394,23 @@
     {
       "id": "aihubmix/mammoth-1-free",
       "name": "Mammoth 1 (free)",
+      "provider": "AIHubMix",
+      "context_window": 0,
+      "max_output": 0,
+      "modalities": [
+        "text"
+      ],
+      "rate_limit": "varies",
+      "notes": "",
+      "source": "https://aihubmix.com/models",
+      "created": null,
+      "available_via": [
+        "AIHubMix"
+      ]
+    },
+    {
+      "id": "aihubmix/elephant-1-free",
+      "name": "Elephant 1 (free)",
       "provider": "AIHubMix",
       "context_window": 0,
       "max_output": 0,
