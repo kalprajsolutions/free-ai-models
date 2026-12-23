@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T11:00:07.747Z",
+  "updated_at": "2026-12-23T11:11:30.072Z",
   "total_free_models": 77,
   "sources": [
     "OpenRouter",
@@ -46,6 +46,31 @@
       "notes": "",
       "source": "https://openrouter.ai/google/lyria-4",
       "created": 1797376078,
+      "available_via": [
+        "OpenRouter",
+        "Kilo Gateway"
+      ],
+      "alt_sources": [
+        {
+          "gateway": "Kilo Gateway",
+          "url": "https://kilo.ai/docs/gateway/models-and-providers"
+        }
+      ]
+    },
+    {
+      "id": "particle-ai/particle-1:free",
+      "name": "Particle AI: Particle-1 (free)",
+      "provider": "Particle ai",
+      "context_window": 1048576,
+      "max_output": 943718,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "rate_limit": "varies",
+      "notes": "",
+      "source": "https://openrouter.ai/particle-ai/particle-1:free",
+      "created": 1793207893,
       "available_via": [
         "OpenRouter",
         "Kilo Gateway"
@@ -247,6 +272,23 @@
       "notes": "",
       "source": "https://aihubmix.com/models",
       "created": "2026-08-11",
+      "available_via": [
+        "AIHubMix"
+      ]
+    },
+    {
+      "id": "aihubmix/nemotron-3-ultra-550b-a55b-free",
+      "name": "Nemotron 3 Ultra 550B A55B (free)",
+      "provider": "Nvidia",
+      "context_window": 1048576,
+      "max_output": 0,
+      "modalities": [
+        "text"
+      ],
+      "rate_limit": "varies",
+      "notes": "",
+      "source": "https://aihubmix.com/models",
+      "created": "2026-06-04",
       "available_via": [
         "AIHubMix"
       ]
@@ -635,6 +677,23 @@
       "created": 1796169600,
       "available_via": [
         "Kilo Gateway"
+      ]
+    },
+    {
+      "id": "aihubmix/flint-v1.1-free",
+      "name": "Flint V1.1 (free)",
+      "provider": "Recursive",
+      "context_window": 262144,
+      "max_output": 0,
+      "modalities": [
+        "text"
+      ],
+      "rate_limit": "varies",
+      "notes": "",
+      "source": "https://aihubmix.com/models",
+      "created": null,
+      "available_via": [
+        "AIHubMix"
       ]
     },
     {
@@ -1082,30 +1141,6 @@
       "created": null
     },
     {
-      "id": "scaledown/toolcall-fast:free",
-      "name": "ScaleDown: Toolcall Fast (free)",
-      "provider": "Scaledown",
-      "context_window": 100000,
-      "max_output": 90000,
-      "modalities": [
-        "text"
-      ],
-      "rate_limit": "varies",
-      "notes": "",
-      "source": "https://openrouter.ai/scaledown/toolcall-fast:free",
-      "created": 1797356898,
-      "available_via": [
-        "OpenRouter",
-        "Kilo Gateway"
-      ],
-      "alt_sources": [
-        {
-          "gateway": "Kilo Gateway",
-          "url": "https://kilo.ai/docs/gateway/models-and-providers"
-        }
-      ]
-    },
-    {
       "id": "aihubmix/decision-model-preview",
       "name": "Decision Model Preview",
       "provider": "AIHubMix",
@@ -1219,23 +1254,6 @@
       ]
     },
     {
-      "id": "aihubmix/toolcall-fast-free",
-      "name": "Toolcall Fast (free)",
-      "provider": "AIHubMix",
-      "context_window": 0,
-      "max_output": 0,
-      "modalities": [
-        "text"
-      ],
-      "rate_limit": "varies",
-      "notes": "",
-      "source": "https://aihubmix.com/models",
-      "created": null,
-      "available_via": [
-        "AIHubMix"
-      ]
-    },
-    {
       "id": "aihubmix/glm-5.3-free",
       "name": "GLM 5.3 (free)",
       "provider": "AIHubMix",
@@ -1290,23 +1308,6 @@
     {
       "id": "aihubmix/flint-latest-free",
       "name": "Flint (free)",
-      "provider": "AIHubMix",
-      "context_window": 0,
-      "max_output": 0,
-      "modalities": [
-        "text"
-      ],
-      "rate_limit": "varies",
-      "notes": "",
-      "source": "https://aihubmix.com/models",
-      "created": null,
-      "available_via": [
-        "AIHubMix"
-      ]
-    },
-    {
-      "id": "aihubmix/flint-v1.1-free",
-      "name": "Flint V1.1 (free)",
       "provider": "AIHubMix",
       "context_window": 0,
       "max_output": 0,
