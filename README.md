@@ -57,7 +57,7 @@ Each model entry includes:
 ## Free models (auto-updated daily)
 
 <!-- TABLE_START -->
-> Last updated: **Thu, 24 Dec 2026 11:11:06 UTC** · 77 models tracked
+> Last updated: **Fri, 25 Dec 2026 11:20:26 UTC** · 77 models tracked
 
 | # | Model | Provider | Context | Modalities | Rate Limit | Source |
 |---|-------|----------|---------|------------|------------|--------|
